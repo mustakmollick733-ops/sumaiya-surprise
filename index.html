@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="A secret birthday mission for Princess Sumaiya.">
+  <title>Princess Sumaiya — The Birthday Mission</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="sparkles" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Birthday mission home"><span class="brand-crown">♛</span> S.M. <span class="brand-line"></span> <span class="brand-small">CLASSIFIED CELEBRATION</span></a>
+    <div class="top-actions">
+      <button class="sound-btn" id="soundToggle" aria-label="Toggle background music"><span id="soundIcon">♫</span><span id="soundLabel">Music off</span></button>
+      <span class="mission-chip"><i></i> PRIVATE MISSION</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="progress-wrap">
+      <div class="progress-meta"><span id="stageLabel">MISSION BRIEFING</span><span id="progressText">01 / 12</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <section class="screen active" data-screen="0">
+      <div class="eyebrow"><span class="eyebrow-line"></span> TOP SECRET • 09 DECEMBER <span class="eyebrow-line"></span></div>
+      <div class="hero-crown">♛</div>
+      <p class="kicker">AN IMPORTANT MESSAGE FOR</p>
+      <h1 class="hero-title">Princess <em>Sumaiya</em></h1>
+      <p class="hero-subtitle">One princess. One special day. One highly suspicious mission.</p>
+      <div class="seal"><span>✦</span><b>ROYAL<br>APPROVAL</b><span>✦</span></div>
+      <button class="primary-btn" data-next>Accept the mission <span>↗</span></button>
+      <p class="tiny-note">Warning: excessive silliness may occur.</p>
+    </section>
+
+    <section class="screen" data-screen="1">
+      <div class="section-icon">♛</div><p class="kicker">IDENTITY VERIFICATION • 01</p>
+      <h2>Hold on… are you <em>the</em> birthday princess?</h2>
+      <p class="body-copy">We have a very important royal guest on our system. Please confirm your identity.</p>
+      <div class="choice-stack">
+        <button class="choice-btn" data-next>Obviously. Who else is this fabulous? <span>✦</span></button>
+        <button class="choice-btn" data-next>I'm just here for the cake. <span>🍰</span></button>
+        <button class="choice-btn" data-next>I refuse to answer without snacks. <span>🍿</span></button>
+      </div>
+      <p class="response" id="identityResponse">Choose wisely, Your Highness.</p>
+    </section>
+
+    <section class="screen" data-screen="2">
+      <div class="section-icon">✧</div><p class="kicker">SECURITY CHECK • 02</p>
+      <h2>Quick question, <em>Your Drama-ness.</em></h2>
+      <p class="body-copy">What is the official royal response when someone says, “Calm down”?</p>
+      <div class="choice-stack quiz" data-correct="2">
+        <button class="choice-btn">A. “I am calm.” (while absolutely not calm)</button>
+        <button class="choice-btn">B. “Who is not calm? Tell me.”</button>
+        <button class="choice-btn">C. “I was born calm. You disturbed the peace.”</button>
+      </div>
+      <p class="response quiz-response">Your answer will be judged by the royal committee.</p>
+      <button class="primary-btn next-hidden" data-next>Continue <span>↗</span></button>
+    </section>
+
+    <section class="screen" data-screen="3">
+      <div class="section-icon">☾</div><p class="kicker">PERSONALITY SCAN • 03</p>
+      <h2>Choose your royal <em>superpower.</em></h2>
+      <p class="body-copy">Every princess has a special talent. Which one is yours?</p>
+      <div class="choice-grid">
+        <button class="tile-btn" data-pick="Professional napper">😴<span>Professional napper</span></button>
+        <button class="tile-btn" data-pick="Queen of comebacks">💅<span>Queen of comebacks</span></button>
+        <button class="tile-btn" data-pick="Snack detector">🍟<span>Snack detector</span></button>
+        <button class="tile-btn" data-pick="Certified drama artist">🎭<span>Certified drama artist</span></button>
+      </div>
+      <p class="response" id="powerResponse">Select your power to reveal your royal title.</p>
+      <button class="primary-btn next-hidden" data-next>That is definitely me <span>↗</span></button>
+    </section>
+
+    <section class="screen" data-screen="4">
+      <div class="section-icon">♡</div><p class="kicker">THE BIG DECISION • 04</p>
+      <h2>Would you rather… <em>royal edition?</em></h2>
+      <p class="body-copy">You can only choose one. No diplomatic answers allowed.</p>
+      <div class="choice-stack">
+        <button class="choice-btn" data-next>Have unlimited cake for life 🍰</button>
+        <button class="choice-btn" data-next>Have everyone agree you're always right 👑</button>
+        <button class="choice-btn" data-next>Get a 3-day weekend every week 💤</button>
+      </div>
+      <p class="tiny-note">The royal committee is taking notes. Very serious business.</p>
+    </section>
+
+    <section class="screen" data-screen="5">
+      <div class="section-icon">⚑</div><p class="kicker">FRIENDSHIP CHALLENGE • 05</p>
+      <h2>One tiny friendship <em>test.</em></h2>
+      <p class="body-copy">If I say “I have something to tell you…”, what should you do?</p>
+      <div class="choice-stack">
+        <button class="choice-btn" data-next>Listen carefully like a responsible person.</button>
+        <button class="choice-btn" data-next>Immediately say “WHAT HAPPENED?!”</button>
+        <button class="choice-btn" data-next>Bring snacks first. Then listen.</button>
+      </div>
+      <p class="response">There are no wrong answers. Except maybe ignoring the message. 😂</p>
+    </section>
+
+    <section class="screen" data-screen="6">
+      <div class="section-icon">🔐</div><p class="kicker">FINAL SECURITY GATE • 06</p>
+      <h2>Are you ready for the <em>secret?</em></h2>
+      <p class="body-copy">You have successfully survived the highly scientific royal investigation.</p>
+      <div class="stamp-card"><span class="stamp-check">✓</span><div><b>MISSION STATUS: CLEARED</b><small>Officially certified birthday royalty</small></div></div>
+      <button class="primary-btn" data-next>Open the mysterious door <span>↗</span></button>
+    </section>
+
+    <section class="screen" data-screen="7">
+      <div class="section-icon">✧</div><p class="kicker">A ROYAL SURPRISE • 07</p>
+      <h2>Choose a <em>mystery gift.</em></h2>
+      <p class="body-copy">Three boxes. One birthday princess. Absolutely no responsible decisions.</p>
+      <div class="gift-row">
+        <button class="gift-box" data-gift="A whole lot of happiness">🎁<span>GIFT 01</span></button>
+        <button class="gift-box" data-gift="Unlimited laughter and good memories">🎁<span>GIFT 02</span></button>
+        <button class="gift-box" data-gift="A year full of beautiful surprises">🎁<span>GIFT 03</span></button>
+      </div>
+      <p class="response" id="giftResponse">Tap one box to reveal your gift.</p>
+      <button class="primary-btn next-hidden" data-next>I'll take it! <span>↗</span></button>
+    </section>
+
+    <section class="screen" data-screen="8">
+      <div class="section-icon">⌛</div><p class="kicker">THE GRAND ANNOUNCEMENT • 08</p>
+      <h2>The moment is <em>almost here.</em></h2>
+      <p class="body-copy">A date fit for royalty. The calendar has been informed.</p>
+      <div class="date-card"><span class="date-day">09</span><span class="date-month">DECEMBER</span><span class="date-caption">THE PRINCESS'S SPECIAL DAY</span></div>
+      <p class="response" id="countdownText">The royal celebration awaits.</p>
+      <button class="primary-btn" data-next>I'm ready for my celebration <span>↗</span></button>
+    </section>
+
+    <section class="screen" data-screen="9">
+      <div class="eyebrow"><span class="eyebrow-line"></span> ALL HAIL THE BIRTHDAY PRINCESS <span class="eyebrow-line"></span></div>
+      <div class="cake-scene">
+        <div class="cake-candles"><span class="flame"></span><span class="flame"></span><span class="flame"></span></div>
+        <div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+      </div>
+      <h2 class="celebrate-title">Happy Birthday,<br><em>Princess Sumaiya!</em></h2>
+      <p class="body-copy">Make a wish, Your Highness. The universe has been warned. ✨</p>
+      <button class="primary-btn" id="blowCandles">Blow out the candles <span>✧</span></button>
+      <p class="response" id="candleResponse">Tap the button to make your birthday wish.</p>
+      <button class="primary-btn next-hidden" data-next>Read your royal message <span>↗</span></button>
+    </section>
+
+    <section class="screen" data-screen="10">
+      <div class="section-icon">✉</div><p class="kicker">A MESSAGE FROM YOUR FRIEND • 10</p>
+      <h2>A little note for <em>you.</em></h2>
+      <div class="letter">
+        <div class="letter-top">✦ &nbsp; FOR PRINCESS SUMAIYA &nbsp; ✦</div>
+        <p class="letter-greeting">Dear Sumaiya,</p>
+        <p id="personalMessage">Hello princess !! Kaisi hooo hmm???<br><br>Ye wishes wagera nai ata meku, islie aysa banake bheja, khair accha dikha honga tumaku to because its unique and most importantly Mai Bheja bolke 😂<br><br>Ab zyada sirr pe nakko chadh jao ye sab bheja bolke @Panda 🐼 ........<br><br>Raat ka kya plan hai ab 🌝 batao batao....</p>
+        <p class="letter-signoff">With lots of good wishes,</p>
+        <p class="signature">Your friend ♡</p>
+      </div>
+      <button class="primary-btn" data-next>One last thing… <span>↗</span></button>
+    </section>
+
+    <section class="screen" data-screen="11">
+      <div class="final-star">✦</div><p class="kicker">MISSION COMPLETE</p>
+      <h2 class="final-title">Keep shining,<br><em>Princess Sumaiya.</em></h2>
+      <p class="body-copy">May your life be as bright as these golden stars, your laughs louder than your drama, and your cake supply never run out.</p>
+      <div class="final-seal">♛</div>
+      <p class="final-date">09 DECEMBER • YOUR DAY, YOUR HIGHNESS</p>
+      <button class="secondary-btn" id="replay">↻ Replay the mission</button>
+      <p class="tiny-note">End of transmission. Go enjoy your birthday. 👑</p>
+    </section>
+  </main>
+  <footer><span>MADE FOR PRINCESS SUMAIYA</span><span>WITH ♡ & A LITTLE MISCHIEF</span></footer>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
